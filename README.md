@@ -1,4 +1,5 @@
 # Smart GST Calculator
+URL link : https://smart-gst-calculator-seven.vercel.app/#calculator
 
 **Free Online GST Calculator for India** — Calculate GST instantly with accurate CGST, SGST, and IGST breakdowns.
 
